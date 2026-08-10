@@ -1,0 +1,18 @@
+{
+  "id": "rotd-codex-bridge",
+  "title": "ROTD Codex Bridge",
+  "description": "Local-only GM bridge for Codex automation in the Rise of the Drow world.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Kevin and Codex"
+    }
+  ],
+  "scripts": [
+    "scripts/bridge.js"
+  ]
+}
