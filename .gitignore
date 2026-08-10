@@ -1,4 +1,2 @@
-dist/
-*.zip
 *.pyc
 __pycache__/

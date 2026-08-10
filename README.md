@@ -15,13 +15,13 @@ package-module.ps1
 
 ## Build Release Assets
 
-For GitHub Releases, use the latest-release download URL as the base URL:
+For the simple GitHub raw-file flow, use the repo `dist` folder as the base URL:
 
 ```powershell
-.\package-module.ps1 -BaseUrl "https://github.com/<github-user>/rotd-codex-bridge/releases/latest/download"
+.\package-module.ps1 -BaseUrl "https://raw.githubusercontent.com/kfinke70/rotd-codex-bridge/main/dist"
 ```
 
-Upload these generated files from `dist/` to the GitHub release:
+Commit these generated files from `dist/`:
 
 ```text
 module.json
@@ -31,7 +31,7 @@ rotd-codex-bridge-0.1.0-forge-upload.zip
 Use this Forge manifest URL:
 
 ```text
-https://github.com/<github-user>/rotd-codex-bridge/releases/latest/download/module.json
+https://raw.githubusercontent.com/kfinke70/rotd-codex-bridge/main/dist/module.json
 ```
 
 ## Local Helper
